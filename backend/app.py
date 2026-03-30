@@ -61,7 +61,7 @@ def summarize_youtube():
     video_id = url.split("v=")[-1].split("&")[0]
 
     try:
-        # Try to get transcript
+    
         if hasattr(YouTubeTranscriptApi, "get_transcript"):
             transcript = YouTubeTranscriptApi.get_transcript(video_id)
         else:
