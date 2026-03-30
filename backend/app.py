@@ -58,7 +58,6 @@ def summarize_youtube():
     if not url or "v=" not in url:
         return jsonify({"error": "Invalid YouTube URL"}), 400
 
-    # Safely extract video ID
     video_id = url.split("v=")[-1].split("&")[0]
 
     try:
@@ -70,7 +69,6 @@ def summarize_youtube():
 
         text = " ".join(t['text'] for t in transcript)
 
-        # Call Groq summarizer
         try:
             summary = get_summary(f"Summarize this YouTube video transcript:\n{text}")
         except Exception as g:
