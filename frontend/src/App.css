@@ -1,24 +1,22 @@
-/* App.css */
-
 body {
   margin: 0;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #f8faff; /* soft white background */
-  color: #0d1b2a; /* dark text for readability */
+  background-color: #f8faff; 
+  color: #0d1b2a; 
 }
 
 .App {
   max-width: 800px;
   margin: 50px auto;
   padding: 30px;
-  background-color: #ffffff; /* white container */
+  background-color: #ffffff; 
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   text-align: center;
 }
 
 h1 {
-  color: #1d4ed8; /* vibrant blue */
+  color: #1d4ed8; 
   margin-bottom: 25px;
 }
 
@@ -27,9 +25,9 @@ h1 {
 }
 
 .mode-buttons button {
-  background-color: #e0e7ff; /* light blue */
+  background-color: #e0e7ff; 
   border: none;
-  color: #1d4ed8; /* blue text */
+  color: #1d4ed8; 
   padding: 10px 20px;
   margin: 0 5px;
   border-radius: 6px;
@@ -39,12 +37,12 @@ h1 {
 }
 
 .mode-buttons button:hover {
-  background-color: #1d4ed8; /* blue hover */
+  background-color: #1d4ed8; 
   color: #ffffff;
 }
 
 .mode-buttons .active {
-  background-color: #1d4ed8; /* active blue */
+  background-color: #1d4ed8; 
   color: #ffffff;
 }
 
@@ -60,7 +58,7 @@ textarea, input[type="text"], input[type="file"] {
 }
 
 textarea:focus, input[type="text"]:focus {
-  border-color: #1d4ed8; /* blue focus */
+  border-color: #1d4ed8; 
 }
 
 button {
@@ -81,16 +79,16 @@ button:disabled {
 }
 
 button:hover:not(:disabled) {
-  background-color: #2563eb; /* darker blue on hover */
+  background-color: #2563eb; 
 }
 
 .summary {
   text-align: left;
-  background-color: #f1f5f9; /* light blue background for summary */
+  background-color: #f1f5f9; 
   padding: 20px;
   border-radius: 10px;
   margin-top: 30px;
-  border-left: 5px solid #1d4ed8; /* blue accent */
+  border-left: 5px solid #1d4ed8; 
 }
 
 .summary h2 {
