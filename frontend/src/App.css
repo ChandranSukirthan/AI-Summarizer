@@ -1,0 +1,104 @@
+/* App.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8faff; /* soft white background */
+  color: #0d1b2a; /* dark text for readability */
+}
+
+.App {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #ffffff; /* white container */
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  color: #1d4ed8; /* vibrant blue */
+  margin-bottom: 25px;
+}
+
+.mode-buttons {
+  margin-bottom: 20px;
+}
+
+.mode-buttons button {
+  background-color: #e0e7ff; /* light blue */
+  border: none;
+  color: #1d4ed8; /* blue text */
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.mode-buttons button:hover {
+  background-color: #1d4ed8; /* blue hover */
+  color: #ffffff;
+}
+
+.mode-buttons .active {
+  background-color: #1d4ed8; /* active blue */
+  color: #ffffff;
+}
+
+textarea, input[type="text"], input[type="file"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0 20px 0;
+  border: 1px solid #cbd5e1; /* subtle border */
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+textarea:focus, input[type="text"]:focus {
+  border-color: #1d4ed8; /* blue focus */
+}
+
+button {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #2563eb; /* darker blue on hover */
+}
+
+.summary {
+  text-align: left;
+  background-color: #f1f5f9; /* light blue background for summary */
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+  border-left: 5px solid #1d4ed8; /* blue accent */
+}
+
+.summary h2 {
+  color: #1d4ed8;
+  margin-bottom: 10px;
+}
+
+.summary p {
+  font-size: 16px;
+  line-height: 1.6;
+}
